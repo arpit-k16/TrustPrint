@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use TrustPrint, please cite the software and attribute the underlying data sources."
+title: TrustPrint
+type: software
+authors:
+  - name: StatGenius
+license: MIT
+abstract: "Geospatial data-quality and spatial agreement analysis for a snapshot of Microsoft ML building footprints."
+keywords:
+  - building footprints
+  - geospatial data quality
+  - spatial validation
+  - Microsoft Innovate 2026
