@@ -94,3 +94,8 @@ Potential uses include triaging data refreshes, reviewing tile provenance before
 TrustPrint is a StatGenius competition project. Thanks to Microsoft for publishing the source footprints and to **© OpenStreetMap contributors** for the independent reference layer. The project is independently developed.
 
 Original TrustPrint code and documentation are MIT-licensed. Microsoft data is under CDLA Permissive 2.0, and the OSM source database is under ODbL 1.0. Cite the project using the provided metadata and retain the applicable source attributions. [License](LICENSE) · [Notices](NOTICE.md) · [Citation](CITATION.cff) · [Contributing](CONTRIBUTING.md)
+
+## Contributors
+
+- [Arpit Kumar](https://github.com/arpit-k16)
+- [Lakshay Bansal](https://github.com/LakshayBansal06)
