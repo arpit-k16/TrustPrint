@@ -99,3 +99,4 @@ Original TrustPrint code and documentation are MIT-licensed. Microsoft data is u
 
 - [Arpit Kumar](https://github.com/arpit-k16)
 - [Lakshay Bansal](https://github.com/LakshayBansal06)
+- [Yash Bansal](https://github.com/YashBansal26)
