@@ -1,0 +1,13 @@
+{
+ "records_with_hash": 50396642,
+ "exact_geom_dup_groups": 0,
+ "records_in_dup_groups": 0,
+ "extra_duplicate_records": 0,
+ "extra_dup_pct": 0.0,
+ "cross_region_dup_pairs": 0,
+ "cross_region_dup_records_top": [],
+ "within_file_dup_records": 0,
+ "centroid_dup_groups": 607,
+ "centroid_extra_records": 607,
+ "centroid_extra_pct": 0.0012044453279248248
+}

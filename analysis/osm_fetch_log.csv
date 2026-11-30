@@ -1,0 +1,77 @@
+status,window_id,region,quadkey,bbox,endpoint,query,retrieved_at_utc,osm_timestamp_base,osm_ways,osm_relations,n_elements,bytes,elapsed_sec,sha_note
+ok,Jordan_122130010,Jordan,122130010.0,"35.75,31.75,35.8,31.8",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](31.75,35.75,31.8,35.8);
+relation[building](31.75,35.75,31.8,35.8););
+out geom;",2026-10-01T12:36:23.048556+00:00,2026-10-01T12:33:49Z,9.0,4.0,13.0,9405.0,25.1,raw response stored in analysis/osm_raw/
+ok,Liechtenstein_120221123,Liechtenstein,120221123.0,"9.5,47.15,9.55,47.2",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](47.15,9.5,47.2,9.55);
+relation[building](47.15,9.5,47.2,9.55););
+out geom;",2026-10-01T12:37:30.747633+00:00,2026-10-01T12:36:06Z,3451.0,5.0,3456.0,2312938.0,64.7,raw response stored in analysis/osm_raw/
+ok,Israel_122130030,Israel,122130030.0,"35.2,30.6,35.25,30.65",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](30.6,35.2,30.65,35.25);
+relation[building](30.6,35.2,30.65,35.25););
+out geom;",2026-10-01T12:38:35.946701+00:00,2026-10-01T12:37:06Z,6.0,0.0,6.0,3406.0,62.2,raw response stored in analysis/osm_raw/
+ok,Latvia_120033311,Latvia,120033311.0,"21.95,56.95,22.0,57.0",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](56.95,21.95,57.0,22.0);
+relation[building](56.95,21.95,57.0,22.0););
+out geom;",2026-10-01T12:41:04.332364+00:00,2026-10-01T12:38:06Z,5008.0,0.0,5008.0,3416181.0,145.4,raw response stored in analysis/osm_raw/
+ok,Turkey_122100112,Turkey,122100112.0,"27.1,40.2,27.15,40.25",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](40.2,27.1,40.25,27.15);
+relation[building](40.2,27.1,40.25,27.15););
+out geom;",2026-10-01T12:41:28.901897+00:00,2026-10-01T12:40:06Z,3.0,0.0,3.0,1851.0,21.5,raw response stored in analysis/osm_raw/
+ok,Somalia_122333130,Somalia,122333130.0,"43.85,4.1,43.9,4.15",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](4.1,43.85,4.15,43.9);
+relation[building](4.1,43.85,4.15,43.9););
+out geom;",2026-10-01T12:41:44.984499+00:00,2026-10-01T12:40:06Z,15.0,0.0,15.0,7179.0,13.1,raw response stored in analysis/osm_raw/
+ok,Iraq_123002000,Iraq,123002000.0,"45.1,36.15,45.15,36.2",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](36.15,45.1,36.2,45.15);
+relation[building](36.15,45.1,36.2,45.15););
+out geom;",2026-10-01T12:42:08.248823+00:00,2026-10-01T12:40:06Z,143.0,16.0,159.0,149351.0,20.3,raw response stored in analysis/osm_raw/
+ok,Romania_120320333,Romania,120320333.0,"27.9,45.4,27.95,45.45",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](45.4,27.9,45.45,27.95);
+relation[building](45.4,27.9,45.45,27.95););
+out geom;",2026-10-01T12:42:43.402211+00:00,2026-10-01T12:41:05Z,37.0,0.0,37.0,22257.0,32.1,raw response stored in analysis/osm_raw/
+ok,IvoryCoast_33331232,IvoryCoast,33331232.0,"-4.1,5.6,-4.05,5.65",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](5.6,-4.1,5.65,-4.05);
+relation[building](5.6,-4.1,5.65,-4.05););
+out geom;",2026-10-01T12:44:38.739872+00:00,2026-10-01T12:43:08Z,171.0,1.0,172.0,84368.0,19.5,raw response stored in analysis/osm_raw/
+ok,Belgium_120202132,Belgium,120202132.0,"4.55,50.95,4.6,51.0",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](50.95,4.55,51.0,4.6);
+relation[building](50.95,4.55,51.0,4.6););
+out geom;",2026-10-01T12:46:16.498449+00:00,2026-10-01T12:44:09Z,4574.0,1.0,4575.0,2595412.0,94.7,raw response stored in analysis/osm_raw/
+ok,Italy_120223322,Italy,120223322,"8.95,41.05,9.0,41.1",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](41.05,8.95,41.1,9.0);
+relation[building](41.05,8.95,41.1,9.0););
+out geom;",2026-10-01T12:55:26.631288+00:00,2026-10-01T12:53:36Z,814.0,0.0,814.0,626613.0,19.0,raw response stored in analysis/osm_raw/
+ok,Malawi_300121311,Malawi,300121311,"33.6,-14.05,33.65,-14.0",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](-14.05,33.6,-14.0,33.65);
+relation[building](-14.05,33.6,-14.0,33.65););
+out geom;",2026-10-01T12:56:15.933740+00:00,2026-10-01T12:53:36Z,553.0,0.0,553.0,254668.0,46.3,raw response stored in analysis/osm_raw/
+ok,Poland_120213203,Poland,120213203,"18.1,50.1,18.15,50.15",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](50.1,18.1,50.15,18.15);
+relation[building](50.1,18.1,50.15,18.15););
+out geom;",2026-10-01T12:56:54.880295+00:00,2026-10-01T12:54:36Z,933.0,0.0,933.0,574181.0,35.9,raw response stored in analysis/osm_raw/
+ok,Greece_120322232,Greece,120322232,"24.15,41.1,24.2,41.15",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](41.1,24.15,41.15,24.2);
+relation[building](41.1,24.15,41.15,24.2););
+out geom;",2026-10-01T12:57:15.206318+00:00,2026-10-01T12:54:36Z,120.0,1.0,121.0,83892.0,17.3,raw response stored in analysis/osm_raw/
+ok,UnitedArabEmirates_123023330,UnitedArabEmirates,123023330,"54.85,23.1,54.9,23.15",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](23.1,54.85,23.15,54.9);
+relation[building](23.1,54.85,23.15,54.9););
+out geom;",2026-10-01T12:57:47.384634+00:00,2026-10-01T12:55:36Z,0.0,0.0,0.0,257.0,29.2,raw response stored in analysis/osm_raw/
+ok,Argentina_210322131,Argentina,210322131,"-58.7,-34.65,-58.65,-34.6",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](-34.65,-58.7,-34.6,-58.65);
+relation[building](-34.65,-58.7,-34.6,-58.65););
+out geom;",2026-10-01T12:58:12.997194+00:00,2026-10-01T12:55:36Z,616.0,2.0,618.0,375427.0,22.6,raw response stored in analysis/osm_raw/
+ok,Mexico_23120230,Mexico,23120230,"-110.95,27.9,-110.9,27.95",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](27.9,-110.95,27.95,-110.9);
+relation[building](27.9,-110.95,27.95,-110.9););
+out geom;",2026-10-01T12:58:32.633720+00:00,2026-10-01T12:56:36Z,15.0,0.0,15.0,13203.0,16.6,raw response stored in analysis/osm_raw/
+ok,GazaStrip_122130001,GazaStrip,122130001,"34.45,31.5,34.5,31.55",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](31.5,34.45,31.55,34.5);
+relation[building](31.5,34.45,31.55,34.5););
+out geom;",2026-10-01T12:58:58.184259+00:00,2026-10-01T12:56:36Z,46567.0,24.0,46591.0,24505429.0,22.5,raw response stored in analysis/osm_raw/
+ok,SaintBarthlemy_32300330,SaintBarthlemy,32300330,"-62.85,17.9,-62.8,17.95",https://maps.mail.ru/osm/tools/overpass/api/interpreter,"[out:json][timeout:120];
+(way[building](17.9,-62.85,17.95,-62.8);
+relation[building](17.9,-62.85,17.95,-62.8););
+out geom;",2026-10-01T12:59:30.324101+00:00,2026-10-01T12:57:36Z,3832.0,3.0,3835.0,2202675.0,29.1,raw response stored in analysis/osm_raw/
